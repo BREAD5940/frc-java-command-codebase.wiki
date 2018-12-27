@@ -32,6 +32,20 @@ Status: Done
 #### Picking up a card
 * Assign it to yourself (put this at the top, in normal text)
 * Keep it updated
+* Make sure the card is in the correct category/column
+* Higher priority cards should be higher on the list 
 * Reference anything people might want to look at (git commits, specific files, documentation)
 * Update the Status: header with a short description 
   * Examples: "Half done," "Needs testing," "Needs code review"
+
+#### Template card:
+
+```
+Priority: Low
+Assigned to: Matt
+Status: Done
+## Add a wiki for kanban system
+
+The wiki needs a description of how to add and edit cards.
+[Current wiki page](https://github.com/mcm001/frc-java-command-codeabase/wiki/Home/_edit)
+```
