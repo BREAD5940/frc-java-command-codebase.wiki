@@ -9,7 +9,8 @@ Take a look at [the kanban project organizer page](https://github.com/mcm001/frc
 ### How to use the kanban organizer thing:
 
 ### Example card in clear text:
-```Priority: High
+```
+Priority: High
 Assigned to: Matt
 Status: Done
 ## How to add/assign cards
@@ -18,7 +19,8 @@ Status: Done
   * Medium: This needs to get done, but not right now - maybe next week
   * High: this is absolutely essential and needs to be worked on NOW for the robot to work
 * Add an Assigned to: to the top of the card
-* Add details/keep this card updated```
+* Add details/keep this card updated
+```
 
 #### Creating a TODO
 * Give it a short name (30 chars) 
